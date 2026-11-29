@@ -34,7 +34,20 @@ body {
   font-family: Inter, system-ui, sans-serif;
   padding: 0 10px;
 }
-
+.loading{
+  color: var(--text-primary);
+  background:
+    radial-gradient(ellipse at 10% 10%,
+      rgba(37, 99, 235, 0.3),
+      transparent 40%),
+    radial-gradient(ellipse at 90% 25%,
+      rgba(14, 165, 233, 0.2),
+      transparent 35%),
+    linear-gradient(135deg,
+      var(--bg-dark),
+      var(--bg-blue),
+      #030b20);
+}
 ::selection {
   background: #2563eb;
   color: white;
