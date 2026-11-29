@@ -3,7 +3,7 @@ import Home from '../HomePage/Home'
 import About from '../AboutPage/About'
 import Skills from '../SkillsPage/Skills'
 import Project from '../ProjectPage/Project'
-import Contact from '../ContactPage/Contact'
+import  Contact  from '../ContactPage/Contact'
 import {Helmet} from 'react-helmet-async'
 const main = (props) => {
 

@@ -8,4 +8,8 @@ export default defineConfig({
     react(),tailwindcss(),
     babel({ presets: [reactCompilerPreset()] })
   ],
+  build: {
+    minify: 'esbuild',
+    sourcemap: false
+  }
 })
