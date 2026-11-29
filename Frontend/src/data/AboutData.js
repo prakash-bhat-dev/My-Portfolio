@@ -4,13 +4,13 @@ import About from "../Components/AboutPage/About"
   {
     id:1,
     AboutIcon:"🎯",
-    AboutTitle:"Frontend Focus",
+    AboutTitle:"Frontend + Backend Focus",
     TitleInfo:"Specialising in clean, responsive user interfaces built from scratch — no frameworks, pure mastery of the web platform.",
   },
     {
        id:2,
     AboutIcon:"🚀",
-    AboutTitle:"10+ Projects",
+    AboutTitle:"8+ Projects",
     TitleInfo:"From personal experiments to full-scale clones of industry-leading products like YouTube and Netflix.",
   },
     {

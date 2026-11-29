@@ -4,6 +4,7 @@ const About = lazy(() => import('../AboutPage/About'))
 const Skills = lazy(() => import('../SkillsPage/Skills'))
 const Project = lazy(() => import('../ProjectPage/Project'))
 const Contact = lazy(() => import('../ContactPage/Contact'))
+const Footer=lazy(()=> import("../Footer/Footer"))
 import Loading from '../LoadingPage/Loading'
 
 const main = (props) => {
@@ -25,6 +26,7 @@ const main = (props) => {
             <Skills />
             <Project />
             <Contact />
+            <Footer />
           </Suspense>
 
         </main>

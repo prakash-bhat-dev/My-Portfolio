@@ -18,7 +18,7 @@ const Navbar = () => {
                         <button type="button" className='w-full flex justify-end pb-10 md:hidden cursor-pointer close' onClick={() => setMenuOpen(false)} aria-label="Close navigation menu">
                             <X aria-hidden="true" />
                         </button>
-                        <ul className='flex gap-8 text-xl md:flex-row flex-col'>
+                        <ul className='flex gap-7 text-xl md:flex-row flex-col'>
                             <li><a href="#home" onClick={() => setMenuOpen(false)} className='inline-block pl-2 pr-2 border-b-4 border-transparent hover:border-[#018FFF]'>Home</a></li>
                             <li><a href="#about" onClick={() => setMenuOpen(false)} className='inline-block pl-2 pr-2 border-b-4 border-transparent hover:border-[#018FFF]'>About</a></li>
                             <li><a href="#skills" onClick={() => setMenuOpen(false)} className='inline-block pl-2 pr-2 border-b-4 border-transparent hover:border-[#018FFF]'>Skills</a></li>
