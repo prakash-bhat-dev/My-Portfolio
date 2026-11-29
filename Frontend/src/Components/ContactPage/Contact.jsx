@@ -1,22 +1,36 @@
-import React from 'react'
+import {React,useState} from 'react'
 import axios from 'axios'
 const Contact = () => {
-
+const [message, setMessage] = useState("");
     const handleSubmit = (e) => {
         e.preventDefault()
         const formData = new FormData(e.target)
         const data = Object.fromEntries(formData.entries());
 
         axios.post("https://my-portfolio-0h1p.onrender.com/api/contact/contacts", data)
-            .then((res) => {
-                alert("Data saved")
-            })
+         .then(() => {
+            setMessage("Message sent successfully!");
 
-        // e.target[0].value = ""
-        // e.target[1].value = ""
-        // e.target[2].value = ""
-        // e.target[3].value = ""
-        // e.target[4].value = ""
+            form.reset();
+
+            setTimeout(() => {
+                setMessage("");
+            }, 3000);
+        })
+        .catch((err) => {
+            console.log(err);
+            setMessage("Failed to send message. Please try again.");
+
+            setTimeout(() => {
+                setMessage("");
+            }, 3000);
+        });
+
+        e.target[0].value = ""
+        e.target[1].value = ""
+        e.target[2].value = ""
+        e.target[3].value = ""
+        e.target[4].value = ""
 
     }
 
@@ -59,8 +73,17 @@ const Contact = () => {
                     <label htmlFor="aboutProject">about project</label>
                     <textarea name="aboutProject" id="aboutProject" placeholder='write about project...' required></textarea>
                 </div>
+                {message && (
+                    <div className={`mt-3 text-sm font-medium text-center ${message.includes("successfully")
+                            ? "text-green-500"
+                            : "text-red-500"
+                        }`}>
+                        {message}
+                    </div>
+                )}
                 <button type="submit" className='bg-blue-500 rounded-2xl pr-4 pl-4 pt-2 pb-2 text-2xl font-semibold cursor-pointer hover:bg-blue-600'>Submit</button>
             </form>
+
         </section>
     )
 }
