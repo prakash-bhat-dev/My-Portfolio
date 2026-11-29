@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+:root {
+  --bg-dark: #020817;
+  --bg-blue: #071b46;
+  --blue-primary: #2563eb;
+  --blue-light: #38bdf8;
+  --text-primary: #f8fafc;
+  --text-secondary: #b8c9e8;
+  --card-border: rgba(59, 130, 246, 0.3);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-margin-top: 60px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text-primary);
+  background:
+    radial-gradient(ellipse at 10% 10%,
+      rgba(37, 99, 235, 0.3),
+      transparent 40%),
+    radial-gradient(ellipse at 90% 25%,
+      rgba(14, 165, 233, 0.2),
+      transparent 35%),
+    linear-gradient(135deg,
+      var(--bg-dark),
+      var(--bg-blue),
+      #030b20);
+  background-attachment: fixed;
+  font-family: Inter, system-ui, sans-serif;
+  padding: 0 10px;
+}
+
+::selection {
+  background: #2563eb;
+  color: white;
+}
+
+
+
+.card {
+  position: relative;
+  overflow: hidden;
+  padding: 24px;
+  border: 1px solid var(--card-border);
+  border-radius: 20px;
+
+  background: linear-gradient(135deg,
+      rgba(30, 64, 175, 0.24),
+      rgba(8, 25, 59, 0.65));
+
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+
+  box-shadow:
+    0 10px 35px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+#form {
+  background: linear-gradient(135deg,
+      rgba(30, 64, 175, 0.24),
+      rgba(8, 25, 59, 0.65));
+  box-shadow:
+    0 10px 35px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    max-width: 700px;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(6, 175, 248, 0.514);
+
+  box-shadow:
+    0 18px 45px rgba(0, 70, 255, 0.16),
+    0 0 22px rgba(56, 189, 248, 0.08);
+}
+
+.card h3 {
+  color: #f8fafc;
+}
+
+.card p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.container {
+  margin: auto;
+  max-width: 1200px;
+}
+
+
+/* Navbar */
+.navbar-section {
+  z-index: 1000;
+  left: 0;
+  right: 0;
+  top: 0;
+  max-width: 1200px;
+  margin: 12px auto;
+  padding: 0px 26px;
+  background: linear-gradient(120deg,
+      rgba(10, 25, 58, 0.88),
+      rgba(15, 45, 95, 0.72));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(96, 165, 250, 0.22);
+  border-radius: 18px;
+  box-shadow:
+    0 8px 30px rgba(0, 0, 0, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  height: 80px;
+
+}
+
+.navstyle{
+  background: linear-gradient(120deg,
+      rgba(10, 25, 58, 0.88),
+      rgba(15, 45, 95, 0.72));
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+input , select ,textarea{
+  background: rgba(8, 25, 59, 0.55);
+  border: 1px solid rgba(147, 197, 253, 0.18);
+  color: #ffffff;
+  padding: 12px 15px;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s ease;
+}
+label{
+  font-size: large;
+  text-transform: capitalize;
+  color: rgb(172, 169, 169);
+}
+
+option{
+  background-color: black;
+  color: white;
+}
+
+/* Logo */
+
+
+
+
+/* Mobile */
+@media (max-width: 640px) {
+  .navbar {
+    width: calc(100% - 24px);
+    padding: 12px 16px;
+    gap: 14px;
+  }
+
+  .navbar-logo {
+    font-size: 1.15rem;
+  }
+
+  .navbar-links {
+    gap: 14px;
+  }
+
+  .navbar-links a {
+    font-size: 0.82rem;
+  }
+
+  .navbar-contact {
+    padding: 9px 12px;
+    font-size: 0.82rem;
+  }
+}
