@@ -7,7 +7,7 @@ const Contact = () => {
         const formData = new FormData(e.target)
         const data = Object.fromEntries(formData.entries());
 
-        axios.post("http://localhost:3000/contact", data)
+        axios.post("http://localhost:3000/api/contact/contacts", data)
             .then((res) => {
                 alert("Data saved")
             })
